@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hey there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
 
-<!--
-**AeroDyn4m1c/AeroDyn4m1c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **Ian**, a 22-year-old developer currently studying a Higher Degree in Web Application Development in Spain.
 
-Here are some ideas to get you started:
+My studies focus on Java, web development (HTML, CSS, JavaScript) and databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also have experience with Python, and I’m exploring frameworks like React, Node.js, Tailwind CSS, and Electron.js.
+
+I speak Spanish (native), German (superior) and English (advanced).
+
+I enjoy learning by building projects, discovering new technologies and gradually showcasing more of my work here on GitHub.
+
+#### Fun Facts:
+
+* I have two cats and a dog
+* I love coffee
+* **Hobbies:** chill with friends, anime, gym, gaming
